@@ -1,0 +1,17 @@
+smart-health-monitoring-system
+│
+├── README.md
+├── circuit-diagram
+│   └── circuit.png
+│
+├── hardware
+│   └── arduino_code.ino
+│
+├── software
+│   └── data_monitoring.py
+│
+├── images
+│   └── project_demo.png
+│
+└── documentation
+    └── project_report.pdf
