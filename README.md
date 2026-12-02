@@ -31,7 +31,7 @@ The firmware in this repository is written for the ESP32 using the Arduino frame
 
 ## Hardware connections
 
-See [GPIO and interface mapping](docs/PIN_CONFIGURATION.md). The actual circuit diagram should be added as `hardware/Circuit_Diagram.png` after verifying it against the physical prototype.
+See [GPIO and interface mapping](docs/PIN_CONFIGURATION.md). A firmware-derived signal connection diagram is available at [hardware/ESP32_Connection_Diagram.svg](hardware/ESP32_Connection_Diagram.svg). It is explicitly labeled as firmware-derived, not as a verified photograph or as-built schematic. Confirm it against the actual prototype before use.
 
 ## Software requirements
 
